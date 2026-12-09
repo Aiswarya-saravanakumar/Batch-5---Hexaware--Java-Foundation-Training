@@ -1,0 +1,36 @@
+Count Steps
+FUNCTION count_steps(data,target)
+      count =0;
+      low = 0;
+      high = length(data)-1
+      while low <= high
+          mid = (low+high)/2
+          count = count+1
+         
+          if data[mid] =target then return mid,count
+          else if data[mid] >target then high mid-1;
+          else low =mid+1;
+      return -1,count;
+
+data = [3,8,15,21,34,42,57,63,71]
+PRINT count_steps(data, 57)
+
+Dry Run
+57
+
+count =0
+low=0
+high=8
+
+0<=8 true
+mid =4
+count=1
+data[mid] =34 not equal to 57
+data[mid] 34>57 false
+34<57 true low =mid+1 =5
+
+5<=8 true
+mid =6
+count=2
+data[mid]=57 eqal to 57 true
+return index = 6 ,count =2
